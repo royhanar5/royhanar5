@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Royhanar</h1>
-<h3 align="center">Hey there! 👋 I'm a passionate Software Developer from Sumenep, East Java, Indonesia. I love exploring new technologies, building innovative projects, and developing solutions through code. Always curious, always learning, and always creating. 🚀</h3>
+<h3 align="center">Hey there! 👋 I'm a passionate Software Developer from Sumenep, East Java, Indonesia 🚀</h3>
 
 - 🔭 I’m currently working on **Personal Projects & University Projects**
 
